@@ -1,0 +1,14 @@
+{
+  "name": "forex-signal-server",
+  "version": "1.0.0",
+  "description": "MT4 -> Node -> Dashboard signal bridge",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.0",
+    "cors": "^2.8.5"
+  }
+}
